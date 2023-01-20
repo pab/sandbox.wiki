@@ -1,6 +1,5 @@
 # List of Fun Holidays 
-
-Note: Factcheck dates
+**Factcheck all dates before posting.**
  
 ## Day-long
 * January 1: National Bloody Mary Day in USA
