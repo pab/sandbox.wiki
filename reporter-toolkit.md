@@ -1,4 +1,4 @@
-# List of online resources I find helpful as a reporter
+_Here's a list of online resources I find helpful as a reporter—_
 
 ## Historical
 * [Archive.org](http://archive.org): Public Domain GOAT
