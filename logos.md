@@ -1,13 +1,14 @@
 # Logos for Pablo Reports
-
-![1](https://user-images.githubusercontent.com/32232710/213837983-080a81cd-8ef5-488e-9f52-389551a56c66.png)
-![2](https://user-images.githubusercontent.com/32232710/213837985-6a982900-6051-4c30-82aa-4117c137220b.png)
-![3](https://user-images.githubusercontent.com/32232710/213837986-4f782253-3123-4184-8845-f0992057e0e7.png)
-![4](https://user-images.githubusercontent.com/32232710/213837988-03460db4-7fd9-43f9-bdfd-df173c097c6e.png)
+## Capitol Dome
 ![5](https://user-images.githubusercontent.com/32232710/213837989-35d51fd3-f867-407a-9c83-1d1b24357a7f.png)
 ![6](https://user-images.githubusercontent.com/32232710/213837991-d16b9f93-81f4-42ea-8a1f-0482a2aef7c7.png)
 ![7](https://user-images.githubusercontent.com/32232710/213837993-7ce53e08-f572-43d4-ae8f-a58362762c72.png)
 ![8](https://user-images.githubusercontent.com/32232710/213837995-8aa8da51-89bf-48e1-a203-fab1035db688.png)
+## Typeface 
+![1](https://user-images.githubusercontent.com/32232710/213837983-080a81cd-8ef5-488e-9f52-389551a56c66.png)
+![2](https://user-images.githubusercontent.com/32232710/213837985-6a982900-6051-4c30-82aa-4117c137220b.png)
+![3](https://user-images.githubusercontent.com/32232710/213837986-4f782253-3123-4184-8845-f0992057e0e7.png)
+![4](https://user-images.githubusercontent.com/32232710/213837988-03460db4-7fd9-43f9-bdfd-df173c097c6e.png)
 
 # Logos for Portraitist
 ![4](https://user-images.githubusercontent.com/32232710/213837842-9e1e2be4-beca-4631-9468-3d54f9fa7cfb.png)
