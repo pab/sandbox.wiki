@@ -7,6 +7,8 @@ _Here's a list of online resources I find helpful as a reporter—_
 * [Wikimedia Commons Portrait Search](https://commons.wikimedia.org/w/index.php?search=Portrait&title=Special:MediaSearch&go=Go&type=image)
 * [Unsplash Search](https://unsplash.com/s/photos/portrait)
 
+***
+
 # Government
 ## Transparency in Government
 * [Open Secrets](http://opensecrets.org): Lobbying disclosures database
@@ -14,6 +16,8 @@ _Here's a list of online resources I find helpful as a reporter—_
 ## Transparency in Advertising
 * [Facebook Ad Library](https://www.facebook.com/ads/library/): Filter by politics
 * [Political TV Ad Archive](http://politicaladarchive.org/): Self explanatory
+
+***
 
 # History
 * [Archive.org](http://archive.org): Public Domain GOAT
