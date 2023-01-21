@@ -1,12 +1,18 @@
+# My Soundtrack 
+## Nicolas Jaar 
+* [Essential Mix (19-05-2012)](https://www.youtube.com/watch?v=J8Tet0io4bc)  
+## [My Analog Journal](https://www.youtube.com/@MyAnalogJournal)
+* Batukizer ([one](https://www.youtube.com/watch?v=GyU8jToVmI8), [two](https://www.youtube.com/watch?v=F8M3UKx7WkQ))
+
 # What I Read 
 ## On Congress 
-* [The Huddle](https://www.politico.com/huddle/)
+* [The Huddle](https://www.politico.com/huddle/) 
 * [Punchbowl](https://punchbowl.news)
 
 ## On Culture 
 * [The Marginalian](https://www.themarginalian.org/) 
 
-# Who I Read
+# Who I Follow
 ## On Congress
 * Andrew Solender
 * Burgess Everett
