@@ -5,12 +5,12 @@
 * Batukizer ([one](https://www.youtube.com/watch?v=GyU8jToVmI8), [two](https://www.youtube.com/watch?v=F8M3UKx7WkQ))
 
 # What I Read 
-## On Congress 
+## Art & Culture 
+* [Artsy Articles](https://www.artsy.net/articles) 
+* [The Marginalian](https://www.themarginalian.org/) 
+## Congress 
 * [The Huddle](https://www.politico.com/huddle/) 
 * [Punchbowl](https://punchbowl.news)
-
-## On Culture 
-* [The Marginalian](https://www.themarginalian.org/) 
 
 # Who I Follow
 ## On Congress
