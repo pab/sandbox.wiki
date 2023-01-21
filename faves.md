@@ -5,13 +5,13 @@
 
 # Who I Read
 ## On Congress
-Andrew Solender
-Burgess Everett
-Eric Garcia 
-Lindsey McPherson
-Marianne Levine 
-Jordain Cairnes 
-Katherine Tully McManus
+* Andrew Solender
+* Burgess Everett
+* Eric Garcia 
+* Lindsey McPherson
+* Marianne Levine 
+* Jordain Cairnes 
+* Katherine Tully McManus
 
 # What I Watch 
 ## On Painting
