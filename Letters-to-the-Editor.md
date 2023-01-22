@@ -14,7 +14,7 @@ I made clear to the late Fred Hiatt just how triggering it is to scroll an Opini
 
 Given Mr. Ryan's hiring freeze, now is perhaps not the most-convenient time to insist that you finally staff Opinions with top-flight Latino writers (yes, plural). This isn't the first letter I've written on the topics of subaltern economic perspectives and Latino inclusion in Post Opinions. Ojalá it will be the last. 
 
-'Til then, I'll keep scrolling the bylines on each of the many daily emails from Post Opinions looking for Latino perspectives and topics relevant to readers who can barely afford to subscribe, but do because we believe in the Post, and keep hoping against history to see the long overdue sea change.
+'Til then, I'll keep scrolling the bylines on each of the many daily emails from Post Opinions looking for Latino perspectives and topics relevant to readers who can barely afford to subscribe, but do because we believe in the Post, and keep hoping against history to see the long overdue sea change. 
 
-All the best,
-Pablo
+All the best, 
+Pablo 
