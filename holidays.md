@@ -77,6 +77,7 @@
 * November 26: National Milk Day in India
 * November 27: Cyber Monday (Bezos Portraits)
 * November 28: National French Toast Day
+* November 30: Mark Twain's Birthday
 * December 7: Letter Writing Day
 * December 10: Human rights day
 * December 15: International Tea Day
