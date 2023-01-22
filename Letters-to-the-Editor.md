@@ -1,4 +1,4 @@
-# 23 Jan 2023: To WASHINGTON POST 
+# 01/23/2023: TO WASHINGTON POST 
 
 Dear Editor,
 
