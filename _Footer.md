@@ -1,1 +1,1 @@
-_'If he be not born to be hang'd our case is miserable' - the boatswain_
+_'If he be not born to be hang'd our case is miserable' 
