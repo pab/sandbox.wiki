@@ -10,7 +10,7 @@ Being poorer than thou is just one of many ways our perspectives as Latinos in t
 
 Sergio's work is excellent, but occasional. In the last six months, there are seven entries under his byline. Two are translations into Spanish of his exceptional English-language work products. So five Opinions bylines by your Latino staff illustrator in half-a-year. No bueno.
 
-I made clear to the late Fred Hiatt just how triggering it is to scroll an Opinions email several times a day and find zero Latino voices. After years of hassling Fred, he finally started making an effort to include Latino voices in Opinions. Then he suddenly died. Post Opinions now seems to be back at square one.
+I made clear to the late Fred Hiatt just how triggering it is to scroll an Opinions email several times a day and find zero Latino voices. After years of hassling Fred, he finally started making an effort to include Latino voices in Opinions. Then he suddenly died.  
 
 Given Mr. Ryan's hiring freeze, now is perhaps not the most-convenient time to insist that you finally staff Opinions with top-flight Latino writers (yes, plural). This isn't the first letter I've written on the topics of subaltern economic perspectives and Latino inclusion in Post Opinions. Ojalá it will be the last. 
 
